@@ -1,248 +1,5 @@
 [
   {
-    "date": "2026-10-19",
-    "categories": {
-      "ESG 공통": [
-        {
-          "title": "ESS 설치 규제 완화…인허가 최대 3개월·비용 7000만원 줄인다",
-          "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17039",
-          "date": "2026-10-19",
-          "press": "ESG경제",
-          "domain": "esgeconomy.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "기술만으론 부족…COP31 앞두고 시험대 오른 기후기술 지원",
-          "link": "https://www.esgeconomy.com/news/articleView.html?idxno=16569",
-          "date": "2026-10-18",
-          "press": "ESG경제",
-          "domain": "esgeconomy.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "CO₂를 땅속 암석으로 바꾼다…구글 등, 차세대 탄소제거 기술에 164억원 투자",
-          "link": "https://www.impacton.net/news/articleView.html?idxno=30286",
-          "date": "2026-10-19",
-          "press": "임팩트온",
-          "domain": "impacton.net",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "IATA, 항공사 호텔 선정에 지속가능성 평가 추진…입찰·계약 기준 개발",
-          "link": "https://www.impacton.net/news/articleView.html?idxno=30281",
-          "date": "2026-10-16",
-          "press": "임팩트온",
-          "domain": "impacton.net",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        }
-      ],
-      "환경(Environment)": [
-        {
-          "title": "탄소배출권 의무적립 대체 '보험' 첫 적용",
-          "link": "http://www.netzeronews.kr/news/articleView.html?idxno=6496",
-          "date": "2026-10-18",
-          "press": "넷제로뉴스",
-          "domain": "netzeronews.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "기후에너지환경부(고위공무원단 승진)",
-          "link": "https://www.todayenergy.kr/news/articleView.html?idxno=304284",
-          "date": "2026-10-16",
-          "press": "투데이에너지",
-          "domain": "todayenergy.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "기후에너지환경부(5급 전보)",
-          "link": "https://www.todayenergy.kr/news/articleView.html?idxno=304258",
-          "date": "2026-10-16",
-          "press": "투데이에너지",
-          "domain": "todayenergy.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "김성환 기후에너지환경부 장관, 2026 노원 달빛산책 참석",
-          "link": "https://www.newspim.com/news/view/20261016001403",
-          "date": "2026-10-16",
-          "press": "뉴스핌",
-          "domain": "newspim.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        }
-      ],
-      "노동/인권(Labor·Human Rights)": [
-        {
-          "title": "정년연장형 임금피크제는 다 합법인가요",
-          "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=237274",
-          "date": "2026-10-19",
-          "press": "매일노동뉴스",
-          "domain": "labortoday.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "옵티칼도 태웅도 불출석, ‘맹탕’ 오명 벗을까",
-          "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=237262",
-          "date": "2026-10-19",
-          "press": "매일노동뉴스",
-          "domain": "labortoday.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "국제노동기구(ILO) 장애포용 정책·전략 이행 보고서 발간",
-          "link": "https://www.socialfocus.co.kr/news/articleView.html?idxno=24238",
-          "date": "2026-10-18",
-          "press": "소셜포커스",
-          "domain": "socialfocus.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "현대제철 당진공장서 40대 협력업체 직원 기계에 끼여 숨져",
-          "link": "https://www.mt.co.kr/index.php/amp/industry/2026/10/18/2026101815145292049",
-          "date": "2026-10-18",
-          "press": "머니투데이",
-          "domain": "mt.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        }
-      ],
-      "반부패/거버넌스(Anti-Corruption)": [
-        {
-          "title": "\"이사회 감독, 재무 넘어 AI·사이버까지\"…EY한영, '미래거버넌스센터' 출범",
-          "link": "https://www.fnnews.com/news/202610120924559089",
-          "date": "2026-10-12",
-          "press": "파이낸셜뉴스",
-          "domain": "fnnews.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "거래소 ‘시총 상폐 제동’ 이의신청…한계기업 퇴출·밸류업 표류 가능성",
-          "link": "https://www.sedaily.com/article/20102978",
-          "date": "2026-10-18",
-          "press": "서울경제",
-          "domain": "sedaily.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "‘저PBR 낙인’ 피할 밸류업 공시 마감 사흘 앞으로⋯제출 기업 단 3곳, 막판 몰리나",
-          "link": "https://www.etoday.co.kr/news/view/2636786?trc=main_newsflash",
-          "date": "2026-10-19",
-          "press": "이투데이",
-          "domain": "etoday.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "임오경의원 , 문화예술위 윤리경영 D+ 추락·사례비 39% 페이백…문예기금도 고갈 위기",
-          "link": "https://www.kgmail.kr/news/articleView.html?idxno=653961",
-          "date": "2026-10-18",
-          "press": "경기매일",
-          "domain": "kgmail.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        }
-      ],
-      "성평등/다양성(Gender·Diversity)": [
-        {
-          "title": "\"아빠 육아휴직은 1년만 근속 인정\"…법 개정 외면한 과기출연연",
-          "link": "https://www.yna.co.kr/view/AKR20261018023500017",
-          "date": "2026-10-19",
-          "press": "연합뉴스",
-          "domain": "yna.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "남성 육아휴직 근속 '1년만' 인정…출연연 4곳 법 미준수",
-          "link": "https://www.asiae.co.kr/article/2026101908131834342",
-          "date": "2026-10-19",
-          "press": "아시아경제",
-          "domain": "asiae.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "송석준 국회의원, 남성 육아휴직 확대법 대표발의",
-          "link": "https://www.kyeonggi.com/article/20261018580153",
-          "date": "2026-10-18",
-          "press": "경기일보",
-          "domain": "kyeonggi.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "육아휴직 늘었는데 근속은 '1년'…출연연 4곳 낡은 규정",
-          "link": "https://www.daejonilbo.com/news/articleView.html?idxno=2307737",
-          "date": "2026-10-19",
-          "press": "대전일보",
-          "domain": "daejonilbo.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        }
-      ],
-      "지속가능금융(Sustainable Finance)": [
-        {
-          "title": "다자외교 데뷔 이형일, 3대 신평사 등 하루에만 11회 양자 면담",
-          "link": "https://www.yna.co.kr/amp/view/AKR20261017028800002",
-          "date": "2026-10-18",
-          "press": "연합뉴스",
-          "domain": "yna.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "제20회 세계해양포럼 내달 부산서 개막",
-          "link": "https://www.yna.co.kr/amp/view/AKR20261016069300051",
-          "date": "2026-10-18",
-          "press": "연합뉴스",
-          "domain": "yna.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "넥센타이어, ESG 평가 '상위 2%'…글로벌 완성차 공급망 공략 탄력",
-          "link": "https://www.fnnews.com/news/202610190810416236",
-          "date": "2026-10-19",
-          "press": "파이낸셜뉴스",
-          "domain": "fnnews.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "지역안배에 밀린 금융 경쟁력",
-          "link": "https://www.fnnews.com/news/202610181903436951",
-          "date": "2026-10-18",
-          "press": "파이낸셜뉴스",
-          "domain": "fnnews.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        }
-      ],
-      "정의로운 전환(Just Transition)": [
-        {
-          "title": "AI 시대, 정의로운 전환의 꿈[김덕호의 갈등사회]",
-          "link": "https://www.edaily.co.kr/News/Read?newsId=01407126645614560&mediaCodeNo=257",
-          "date": "2026-10-19",
-          "press": "이데일리",
-          "domain": "edaily.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "'전작권 전환' 두고 공방…민주 \"굴종적\" 국힘 \"李임기 억지로 맞추기\"",
-          "link": "https://nwww.newsis.com/view/NISX20261018_0003830475",
-          "date": "2026-10-18",
-          "press": "뉴시스",
-          "domain": "nwww.newsis.com",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "강릉국수축제 25만명 북적…'참여형 미식축제' 전환 효과",
-          "link": "https://www.yna.co.kr/view/AKR20261018030900062",
-          "date": "2026-10-18",
-          "press": "연합뉴스",
-          "domain": "yna.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        },
-        {
-          "title": "DS증권 \"유럽 방산주 추세전환, 韓 방산도 상승 가능성\"",
-          "link": "https://www.yna.co.kr/amp/view/AKR20261019021300008",
-          "date": "2026-10-19",
-          "press": "연합뉴스",
-          "domain": "yna.co.kr",
-          "reason": "규칙 기반 자동 선정 (AI 미사용)"
-        }
-      ]
-    }
-  },
-  {
     "date": "2026-10-20",
     "categories": {
       "ESG 공통": [
@@ -14474,6 +14231,249 @@
           "date": "2026-12-17",
           "press": "뉴시스",
           "domain": "newsis.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        }
+      ]
+    }
+  },
+  {
+    "date": "2026-12-19",
+    "categories": {
+      "ESG 공통": [
+        {
+          "title": "美, AI 데이터센터 탄소배출 평가 없이 가스관 건설 승인",
+          "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17831",
+          "date": "2026-12-18",
+          "press": "ESG경제",
+          "domain": "esgeconomy.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "ISSB 공시기준 전 세계 35개 관할권 도입…13곳 추가 도입 추진",
+          "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17826",
+          "date": "2026-12-18",
+          "press": "ESG경제",
+          "domain": "esgeconomy.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "인증·컨설팅서 엔지니어링·투자실사로…글로벌 ESG 서비스 시장 재편",
+          "link": "https://www.impacton.net/news/articleView.html?idxno=31183",
+          "date": "2026-12-18",
+          "press": "임팩트온",
+          "domain": "impacton.net",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "SBTi 넷제로 표준 2.0, 감축목표 미달해도 대응 조치 인정…장벽·조치는 매년 공시해야",
+          "link": "https://www.impacton.net/news/articleView.html?idxno=31192",
+          "date": "2026-12-18",
+          "press": "임팩트온",
+          "domain": "impacton.net",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        }
+      ],
+      "환경(Environment)": [
+        {
+          "title": "부품 70개를 하나로…전기차 생산비 낮춘 ‘일체형’의 그늘",
+          "link": "https://www.ekn.kr/web/view.php?key=20261218021515301",
+          "date": "2026-12-18",
+          "press": "에너지경제신문",
+          "domain": "ekn.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "전력거래소, 재생에너지 100GW 시대 대비 AI 전환 추진",
+          "link": "https://m.ekn.kr/view.php?key=20261217025434750",
+          "date": "2026-12-17",
+          "press": "에너지경제신문",
+          "domain": "m.ekn.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "호반건설, 친환경과 상생을 쌓아 미래를 짓다",
+          "link": "https://www.greenpostkorea.co.kr/news/articleView.html?idxno=308410",
+          "date": "2026-12-18",
+          "press": "그린포스트코리아",
+          "domain": "greenpostkorea.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "글로벌 탄소배출권 시장, 품질관리 기준 높인다",
+          "link": "http://www.netzeronews.kr/news/articleView.html?idxno=6908",
+          "date": "2026-12-18",
+          "press": "넷제로뉴스",
+          "domain": "netzeronews.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        }
+      ],
+      "노동/인권(Labor·Human Rights)": [
+        {
+          "title": "애거슨, 2026 고용노동부 장관상 수상",
+          "link": "https://www.mt.co.kr/industry/2026/12/17/2026121711082882493",
+          "date": "2026-12-17",
+          "press": "머니투데이",
+          "domain": "mt.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "2026 미래창조경영우수기업대상 & 고용노동부 장관상 시상식 성료",
+          "link": "https://www.mt.co.kr/industry/2026/12/17/2026121609093421549",
+          "date": "2026-12-17",
+          "press": "머니투데이",
+          "domain": "mt.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "평택 창고 선반 붕괴로 노동자 2명 사망, 노동부 특별감독",
+          "link": "https://www.labortoday.co.kr/news/articleView.html?idxno=238335",
+          "date": "2026-12-18",
+          "press": "매일노동뉴스",
+          "domain": "labortoday.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "(참고) 고용노동부 장관, 중대재해처벌법 적용 첫 번째 50인 미만 현장 찾아 수습 지시",
+          "link": "https://go.seoul.co.kr/news/prnewsView.php?id=330906&section=b_sec_1&page=2645",
+          "date": "2026-12-18",
+          "press": "서울Pn",
+          "domain": "go.seoul.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        }
+      ],
+      "반부패/거버넌스(Anti-Corruption)": [
+        {
+          "title": "삼성전자 임원실서 기밀 빼낸 직원 등 12명 기소…내부통제 도마 위",
+          "link": "https://www.esgeconomy.com/news/articleView.html?idxno=17836",
+          "date": "2026-12-18",
+          "press": "ESG경제",
+          "domain": "esgeconomy.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "현대지에프홀딩스, 현대홈쇼핑지주 흡수합병…지배구조 개편 마무리",
+          "link": "https://biz.heraldcorp.com/article/10974082",
+          "date": "2026-12-18",
+          "press": "헤럴드경제",
+          "domain": "biz.heraldcorp.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "페루, OECD 뇌물방지 현장실사 또 연기…'심각한 우려'",
+          "link": "http://www.kmkj.kr/news/articleViewAmp.html?idxno=151905",
+          "date": "2026-12-19",
+          "press": "국민기자뉴스",
+          "domain": "kmkj.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "주주간 의결권 약정 위반, 주주총회 결의를 뒤집을 수 있을까",
+          "link": "https://www.lawtalk.co.kr/posts/230971",
+          "date": "2026-12-18",
+          "press": "로톡",
+          "domain": "lawtalk.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        }
+      ],
+      "성평등/다양성(Gender·Diversity)": [
+        {
+          "title": "제주 공공기관 44곳, '성평등 동행' 선언식",
+          "link": "https://www.newsis.com/view/NISX20261218_0003914739",
+          "date": "2026-12-18",
+          "press": "뉴시스",
+          "domain": "newsis.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "경북여성정책개발원, 가족환경 변화 반영한 정책 전환 모색",
+          "link": "https://www.womennews.co.kr/news/articleView.html?idxno=285878",
+          "date": "2026-12-18",
+          "press": "여성신문",
+          "domain": "womennews.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "여성신문이 낳은 스타 작가 ‘반쪽이’… “반쪽 세상은 이제 그만… 다정하고 친밀한 삶 그립니다”",
+          "link": "https://www.womennews.co.kr/news/articleView.html?idxno=284840",
+          "date": "2026-12-18",
+          "press": "여성신문",
+          "domain": "womennews.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "서귀포시, 찾아가는 성인지 감수성 향상 교육 성황리 마무리",
+          "link": "http://www.headlinejeju.co.kr/news/articleView.html?idxno=604078",
+          "date": "2026-12-18",
+          "press": "헤드라인제주",
+          "domain": "headlinejeju.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        }
+      ],
+      "지속가능금융(Sustainable Finance)": [
+        {
+          "title": "서울 강서구 '2046 지속가능발전 기본전략' 확정",
+          "link": "https://www.yna.co.kr/view/AKR20261218114800004",
+          "date": "2026-12-18",
+          "press": "연합뉴스",
+          "domain": "yna.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "완주군 품목농업인연구회, 상생 포럼 열고 지속 가능 농업 탐색",
+          "link": "https://www.yna.co.kr/view/RPR20261218002800353",
+          "date": "2026-12-18",
+          "press": "연합뉴스",
+          "domain": "yna.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "\"국민 목소리를 경영지표로…\" 김창수號 사학연금의 실험 [fn마켓워치]",
+          "link": "https://www.fnnews.com/news/202612181436530680",
+          "date": "2026-12-18",
+          "press": "파이낸셜뉴스",
+          "domain": "fnnews.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "서울 전역·경기 12곳 토허제 6개월 연장",
+          "link": "https://www.fnnews.com/news/202612181411197437",
+          "date": "2026-12-18",
+          "press": "파이낸셜뉴스",
+          "domain": "fnnews.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        }
+      ],
+      "정의로운 전환(Just Transition)": [
+        {
+          "title": "댐·저수지 용도전환 등 인력 확충…첨단산업에 힘 싣는 기후부",
+          "link": "https://www.newsis.com/view/NISX20261218_0003914357",
+          "date": "2026-12-18",
+          "press": "뉴시스",
+          "domain": "newsis.com",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "강원랜드, 석탄산업 전환지역 이전기업 3곳 선정",
+          "link": "https://www.yna.co.kr/view/AKR20261217171200062",
+          "date": "2026-12-17",
+          "press": "연합뉴스",
+          "domain": "yna.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "충남도의회 정의로운 전환 특위, 석탄화력발전소 폐지 대응책 점검",
+          "link": "https://www.eronnews.co.kr/news/articleView.html?idxno=49555",
+          "date": "2026-12-19",
+          "press": "이론경제",
+          "domain": "eronnews.co.kr",
+          "reason": "규칙 기반 자동 선정 (AI 미사용)"
+        },
+        {
+          "title": "노동부, 고용노동 메타데이터 일반에 공개…중앙부처 최초",
+          "link": "https://www.yna.co.kr/view/AKR20261218050100530",
+          "date": "2026-12-18",
+          "press": "연합뉴스",
+          "domain": "yna.co.kr",
           "reason": "규칙 기반 자동 선정 (AI 미사용)"
         }
       ]
